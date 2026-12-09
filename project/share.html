@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share your own easy recipe with Simple Home Kitchen.">
+    <title>Simple Home Kitchen | Share a Recipe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/logo.svg" alt="Simple Home Kitchen logo" width="60" height="60">
+            <h1>Simple Home Kitchen</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="share.html" class="current">Share</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Share Your Recipe</h2>
+        <p>Do you have an easy recipe? Fill out the form below to save it.</p>
+
+        <form id="share-form">
+            <label for="your-name">Your name</label>
+            <input type="text" id="your-name" name="your-name" required>
+
+            <label for="recipe-name">Recipe name</label>
+            <input type="text" id="recipe-name" name="recipe-name" required>
+
+            <label for="recipe-category">Dish type</label>
+            <select id="recipe-category" name="recipe-category" required>
+                <option value="">Choose one</option>
+                <option value="Rice">Rice</option>
+                <option value="Soup">Soup</option>
+                <option value="Swallow">Swallow</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="recipe-time">Cooking time in minutes</label>
+            <input type="number" id="recipe-time" name="recipe-time" min="1" max="240" required>
+
+            <label for="ingredients">Ingredients</label>
+            <textarea id="ingredients" name="ingredients" rows="4" required></textarea>
+
+            <label for="steps">Steps</label>
+            <textarea id="steps" name="steps" rows="4" required></textarea>
+
+            <button type="submit">Share Recipe</button>
+        </form>
+
+        <p id="message" aria-live="polite"></p>
+
+        <h2>Your Shared Recipes</h2>
+        <ul id="shared-list"></ul>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Simple Home Kitchen</p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+
+    <script src="scripts/year.js"></script>
+    <script src="scripts/share.js"></script>
+</body>
+</html>

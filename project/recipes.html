@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse easy Nigerian rice, soup, and swallow recipes.">
+    <title>Simple Home Kitchen | Recipes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/logo.svg" alt="Simple Home Kitchen logo" width="60" height="60">
+            <h1>Simple Home Kitchen</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html" class="current">Recipes</a></li>
+                <li><a href="share.html">Share</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>All Recipes</h2>
+        <label for="category">Choose a dish type</label>
+        <select id="category" name="category">
+            <option value="All">All</option>
+            <option value="Rice">Rice</option>
+            <option value="Soup">Soup</option>
+            <option value="Swallow">Swallow</option>
+        </select>
+        <p id="count"></p>
+        <div id="recipe-list" class="cards"></div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Simple Home Kitchen</p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+
+    <script src="scripts/year.js"></script>
+    <script src="scripts/data.js"></script>
+    <script src="scripts/recipes.js"></script>
+</body>
+</html>
